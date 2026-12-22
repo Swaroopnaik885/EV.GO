@@ -13,6 +13,363 @@
   }
 }
 
+/* Shared responsive foundation: preserve the original visual design while
+   allowing each page to contract smoothly between the supplied Figma frames. */
+:root {
+  --evgo-gutter: clamp(1rem, 4.5vw, 5rem);
+  --evgo-section-gap: clamp(2rem, 5vw, 5rem);
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  min-width: 320px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+#main1,
+#main2,
+#main3,
+#main4,
+#main5,
+#main7,
+#main8,
+#info,
+#products,
+#Contact,
+#forms,
+#mainBlock,
+#main-block,
+#main-content,
+#Accessories,
+#CON-NMA {
+  min-width: 0;
+  width: 100%;
+}
+
+#main1,
+#main2,
+#main3,
+#main4,
+#main5,
+#main7,
+#main8,
+#products {
+  margin-inline: auto;
+}
+
+#menuSection2 {
+  width: min(82vw, 325px);
+  min-width: 0;
+  max-width: 325px;
+}
+
+#forms {
+  min-width: 0;
+}
+
+#forms form,
+#Content_Form {
+  width: 100%;
+  min-width: 0;
+}
+
+#stations {
+  width: 100%;
+  min-width: 0;
+  padding-inline: clamp(1rem, 5vw, 5rem);
+}
+
+#Contact {
+  min-width: 0;
+}
+
+#G1,
+#G2,
+#G3 {
+  min-width: 0;
+}
+
+#G1 img,
+#G2 img,
+#G3 img {
+  min-width: 0;
+  object-fit: cover;
+}
+
+#box1,
+#box2,
+#pro,
+#offer,
+#varients,
+#var-colors,
+#About,
+#accessories,
+#Accessories_boxes,
+#CON-NMA,
+#Con-Boost,
+#NMA {
+  min-width: 0;
+}
+
+input,
+select,
+textarea,
+button {
+  max-width: 100%;
+}
+
+@media (max-width: 639px) {
+  :root {
+    --evgo-gutter: clamp(0.875rem, 4vw, 1.25rem);
+    --evgo-section-gap: 2.25rem;
+  }
+
+  #main1,
+  #main2,
+  #main3,
+  #main4,
+  #main5,
+  #main7,
+  #main8,
+  #products,
+  #info {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  #main1,
+  #main2,
+  #main3,
+  #main4,
+  #main5,
+  #main7,
+  #main8 {
+    padding-inline: var(--evgo-gutter);
+  }
+
+  #info {
+    padding-inline: 0;
+  }
+
+  #stations {
+    padding-inline: var(--evgo-gutter) !important;
+    gap: 1rem;
+  }
+
+  #Contact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(0.75rem, 5vw, 1.5rem);
+    row-gap: 2rem;
+    padding-inline: var(--evgo-gutter);
+  }
+
+  #Extra {
+    min-width: 0;
+    grid-column: 1 / -1;
+  }
+
+  #forms {
+    padding-inline: var(--evgo-gutter);
+  }
+
+  #forms label,
+  #Content_Form label {
+    max-width: 100%;
+  }
+
+  #forms input,
+  #forms select,
+  #forms textarea,
+  #Content_Form input,
+  #Content_Form select,
+  #Content_Form textarea {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #G1,
+  #G2,
+  #G3 {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.875rem;
+    height: auto;
+  }
+
+  #G1 img,
+  #G2 img,
+  #G3 img {
+    display: block;
+    width: 100% !important;
+    height: auto;
+    max-height: none;
+    border-radius: 0.75rem;
+  }
+
+  #Accessories {
+    padding-inline: 0;
+  }
+
+  #Accessories_boxes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #Con-Boost,
+  #NMA {
+    width: 100%;
+    height: auto;
+  }
+
+  #Con-Boost .textTag > div:last-child {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  #box1,
+  #box2,
+  #pro,
+  #offer,
+  #varients,
+  #var-colors,
+  #About {
+    max-width: 100%;
+  }
+
+  #varients,
+  #var-colors {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+  }
+
+  #M-bar {
+    width: 100%;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  :root {
+    --evgo-gutter: clamp(1.5rem, 4vw, 3rem);
+    --evgo-section-gap: clamp(2.5rem, 5vw, 4rem);
+  }
+
+  #main1,
+  #main2,
+  #main3,
+  #main4,
+  #main5,
+  #main7,
+  #main8,
+  #products,
+  #info {
+    width: 100%;
+    max-width: min(100%, 960px);
+    min-width: 0;
+    margin-inline: auto;
+  }
+
+  #main1,
+  #main2,
+  #main3,
+  #main4,
+  #main5,
+  #main7,
+  #main8 {
+    padding-inline: var(--evgo-gutter);
+  }
+
+  #info {
+    padding-inline: 0;
+  }
+
+  #stations {
+    padding-inline: var(--evgo-gutter) !important;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #Contact {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    padding-inline: var(--evgo-gutter);
+  }
+
+  #Extra {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  #forms {
+    padding-inline: clamp(2rem, 8vw, 5rem);
+  }
+
+  #G1,
+  #G2,
+  #G3 {
+    height: auto;
+    align-items: stretch;
+  }
+
+  #G1 img,
+  #G2 img,
+  #G3 img {
+    min-width: 0;
+    height: clamp(13rem, 24vw, 20rem);
+  }
+
+  #Accessories_boxes {
+    flex-wrap: wrap;
+  }
+
+  #Con-Boost,
+  #NMA {
+    min-width: 0;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #Contact {
+    gap: clamp(1rem, 2vw, 2rem);
+    padding-inline: clamp(1.5rem, 3vw, 3rem);
+  }
+
+  #main1,
+  #main2,
+  #main3,
+  #main4,
+  #main5,
+  #main7,
+  #main8,
+  #products {
+    padding-inline: clamp(1.5rem, 3vw, 3rem);
+  }
+
+  #forms {
+    padding-inline: clamp(3rem, 9vw, 8rem);
+  }
+}
+
 /* Respect user motion preferences across CSS-driven interactions. */
 @media (prefers-reduced-motion: reduce) {
   *,
