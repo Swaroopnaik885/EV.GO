@@ -1,3 +1,5 @@
+const prefersReducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
+
 // JS for Background Shape moving
 // Background Shape moving
 function getRandom(min, max) {
@@ -78,11 +80,15 @@ function getRandom(min, max) {
   }
 
   function startParticles() {
+    if (prefersReducedMotion) return;
     const containerWidth = 50;
     const containerHeight = 50;
 
-    const p1 = new Particle(document.getElementById('circle1'), containerWidth, containerHeight);
-    const p2 = new Particle(document.getElementById('circle2'), containerWidth, containerHeight);
+    const circle1 = document.getElementById('circle1');
+    const circle2 = document.getElementById('circle2');
+    if (!circle1 || !circle2) return;
+    const p1 = new Particle(circle1, containerWidth, containerHeight);
+    const p2 = new Particle(circle2, containerWidth, containerHeight);
 
     let lastTime = performance.now();
     
@@ -200,11 +206,11 @@ function updateBike() {
   BikeImg.style.marginLeft = responsiveValue({ screen, ...bike.left }) + "px";
 
   // update text
-  BikeName.innerHTML = bike.name;
-  value1.innerHTML = bike.stats[0];
-  value2.innerHTML = bike.stats[1];
-  value3.innerHTML = bike.stats[2];
-  value4.innerHTML = bike.stats[3];
+  BikeName.textContent = bike.name;
+  value1.textContent = bike.stats[0];
+  value2.textContent = bike.stats[1];
+  value3.textContent = bike.stats[2];
+  value4.textContent = bike.stats[3];
 
   // next bike
   currentBike = currentBike === 3 ? 1 : currentBike + 1;
@@ -221,7 +227,7 @@ function updateTextColor(activeSlider) {
   });
 }
 
-setInterval(updateBike, 4000);
+if (!prefersReducedMotion) window.setInterval(updateBike, 4000);
 
 updateBike();
 
@@ -510,7 +516,7 @@ function autoRotate() {
 function onSlideClick(index) {
   clearInterval(intervalId);
   activateSlide(index);
-  intervalId = setInterval(autoRotate, 5000);
+  if (!prefersReducedMotion) intervalId = window.setInterval(autoRotate, 5000);
 }
 
 slides.forEach((slide, index) => {
@@ -518,7 +524,7 @@ slides.forEach((slide, index) => {
 });
 window.addEventListener("resize", updateTitles);
 
-intervalId = setInterval(autoRotate, 5000);
+if (!prefersReducedMotion) intervalId = window.setInterval(autoRotate, 5000);
 updateTitles();
 
 
@@ -584,7 +590,7 @@ function nextSlide() {
 
 function restartAuto() {
   clearInterval(interval);
-  interval = setInterval(nextSlide, 5000);
+  if (!prefersReducedMotion) interval = window.setInterval(nextSlide, 5000);
 }
 
 dots.forEach((dot, i) => {
