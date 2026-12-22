@@ -17,6 +17,7 @@ EV.GO is a **fictional electric-mobility website concept** created as a collabor
 
 - HTML5, CSS, JavaScript (ES modules)
 - Tailwind CSS 3.4.17, compiled and minified during deployment
+- Sharp, used to convert oversized embedded PNG illustrations into optimized WebP assets
 - Leaflet.js with OpenStreetMap tiles
 - Figma
 - GitHub Pages and GitHub Actions
@@ -32,7 +33,7 @@ npm install
 npm run build
 ```
 
-Then serve the repository root with a local static server. The production stylesheet is generated at `assets/css/tailwind.css`.
+Then serve the repository root with a local static server. The production stylesheet is generated at `assets/css/tailwind.css`; the embedded PNG illustrations are extracted and converted to WebP during the build.
 
 ## Live demo
 
