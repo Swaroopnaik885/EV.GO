@@ -2,6 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer utilities {
+  .scrollbar-y-hide {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .scrollbar-y-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
 /* Respect user motion preferences across CSS-driven interactions. */
 @media (prefers-reduced-motion: reduce) {
   *,
