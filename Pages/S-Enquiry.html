@@ -237,36 +237,36 @@
         <h4 class="text-center justify-center text-black text-base lg:text-sm font-medium font-mohave leading-snug">Need servicing or maintenance for your EV.GO scooter? Our expert team is ready to help! Fill out the form below with your details</h4>
         <form id="Content_Form" action="#" enctype="multipart/form-data" method="POST" class="w-full h-auto flex flex-col justify-center items-start font-mohave mt-5 gap-4">
           <div id="name1" class="w-full h-auto flex flex-col justify-center items-start gap-1">
-            <h3 class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Full Name:</h3>
-            <input type="text" name="name" id="FName" placeholder="Enter your name" required class="w-full h-auto bg-white border border-[rgb(0,175,184)] rounded-xl px-3 py-2 pt-3 justify-center text-black text-xl font-semibold leading-7 focus:border-[rgb(0,175,184)] focus:outline-none">
+            <label for="FName" class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Full Name:</label>
+            <input type="text" name="name" id="FName" autocomplete="name" placeholder="Enter your name" required class="w-full h-auto bg-white border border-[rgb(0,175,184)] rounded-xl px-3 py-2 pt-3 justify-center text-black text-xl font-semibold leading-7 focus:border-[rgb(0,175,184)] focus:outline-none">
           </div>
           <div id="email1" class="w-full h-auto flex flex-col justify-center items-start gap-1">
-            <h3 class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Email Address:</h3>
-            <input type="email" name="email" id="Email" placeholder="Enter your email id" required class="w-full h-auto bg-white border border-[rgb(0,175,184)] rounded-xl px-3 py-2 pt-3 justify-center text-black text-xl font-semibold leading-7 focus:border-[rgb(0,175,184)] focus:outline-none">    
+            <label for="Email" class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Email Address:</label>
+            <input type="email" name="email" id="Email" autocomplete="email" placeholder="Enter your email id" required class="w-full h-auto bg-white border border-[rgb(0,175,184)] rounded-xl px-3 py-2 pt-3 justify-center text-black text-xl font-semibold leading-7 focus:border-[rgb(0,175,184)] focus:outline-none">    
           </div>
           <div id="phone1" class="w-full h-auto flex flex-col justify-center items-start gap-1">
-            <h3 class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Phone Number:</h3>
+            <label for="Phone" class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Phone Number:</label>
             <div class="relative w-full flex border border-[rgb(0,175,184)] rounded-xl px-3 py-2 pt-3 gap-1">
               <span id="NineOne" class="text-neutral-400 text-xl font-semibold">+91</span>
               <input type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" autocomplete="tel-national" name="phone" id="Phone" placeholder="00000 00000" required class="w-full h-auto justify-center text-black text-xl font-semibold leading-7 focus:border-[rgb(0,175,184)] focus:outline-none bg-white">
             </div>
           </div>
           <div id="address1" class="w-full h-auto flex flex-col justify-center items-start gap-1">
-            <h3 class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">State/UT:</h3>
-            <input type="text" name="state" id="Address1" placeholder="Enter your state" required class="w-full h-auto border border-[rgb(0,175,184)] bg-white rounded-xl px-3 py-2 pt-3 justify-center text-black text-xl font-semibold leading-7 focus:border-[rgb(0,175,184)] focus:outline-none">
+            <label for="Address1" class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">State/UT:</label>
+            <input type="text" name="state" id="Address1" autocomplete="address-level1" placeholder="Enter your state" required class="w-full h-auto border border-[rgb(0,175,184)] bg-white rounded-xl px-3 py-2 pt-3 justify-center text-black text-xl font-semibold leading-7 focus:border-[rgb(0,175,184)] focus:outline-none">
           </div>
           <div id="address2" class="w-full h-auto flex flex-col lg:flex-row justify-center items-start gap-4 lg:gap-x-10">
             <div id="city" class="w-full h-auto gap-2">
-              <h3 class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">City:</h3>
-              <input type="text" name="city" id="Address2" placeholder="Enter your city" required class="w-full h-auto border border-[rgb(0,175,184)] bg-white rounded-xl px-3 py-2 pt-3 justify-center text-black text-xl font-semibold leading-7 focus:border-[rgb(0,175,184)] focus:outline-none">
+              <label for="Address2" class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">City:</label>
+              <input type="text" name="city" id="Address2" autocomplete="address-level2" placeholder="Enter your city" required class="w-full h-auto border border-[rgb(0,175,184)] bg-white rounded-xl px-3 py-2 pt-3 justify-center text-black text-xl font-semibold leading-7 focus:border-[rgb(0,175,184)] focus:outline-none">
             </div>
             <div id="pinCode" class="w-full h-auto flex flex-col justify-center items-start gap-1">
-              <h3 class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Pin Code:</h3>
+              <label for="Address3" class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Pin Code:</label>
               <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="postal-code" name="pincode" id="Address3" placeholder="Enter your area pin code" required class="w-full h-auto border border-[rgb(0,175,184)] bg-white rounded-xl px-3 py-2 pt-3 justify-center text-black text-xl font-semibold leading-7 focus:border-[rgb(0,175,184)] focus:outline-none">
             </div>
           </div>
           <div id="ModelSelection" class="w-full h-auto flex flex-col justify-center items-start gap-1">
-            <h3 class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Select EV.GO Model:</h3>
+            <label for="dropdownBtn1" class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Select EV.GO Model:</label>
             <div class="relative w-full" id="customSelectWrapper1">
               <button type="button" id="dropdownBtn1" class="w-full h-auto border border-[rgb(0,175,184)] rounded-xl px-3 py-2 pt-3 text-left text-neutral-400 text-xl font-semibold leading-7 focus:outline-none flex justify-between items-center">
                 <span id="selectedOption1">Select Model</span>
@@ -283,11 +283,11 @@
             </div>   
           </div>
           <div id="ModelNumber" class="w-full h-auto flex flex-col justify-center items-start gap-1">
-            <h3 class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Model Number:</h3>
+            <label for="ModelNumberInput" class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Model Number:</label>
             <input type="text" name="modelNumber" id="ModelNumberInput" placeholder="EVO 00000" required class="w-full h-auto border border-[rgb(0,175,184)] rounded-xl px-3 py-2 pt-3 justify-center text-black text-xl font-semibold leading-7 focus:border-[rgb(0,175,184)] focus:outline-none">
           </div>
           <div id="ServiceType" class="w-full h-auto flex flex-col justify-center items-start gap-1">
-            <h3 class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Select Service Type:</h3>
+            <label for="dropdownBtn2" class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Select Service Type:</label>
             <div class="relative w-full" id="customSelectWrapper2">
               <button type="button" id="dropdownBtn2" class="w-full h-auto border border-[rgb(0,175,184)] rounded-xl px-3 py-2 pt-3 text-left text-neutral-400 text-xl font-semibold leading-7 focus:outline-none flex justify-between items-center">
               <span id="selectedOption2">Select Service</span>
@@ -329,15 +329,15 @@
             </div>
           </div>
           <div id="PreferedServiceDate" class="w-full h-auto flex flex-col justify-center items-start mt-4 gap-1">
-            <h3 class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Preferred Service Date:</h3>
+            <label for="ServiceDate" class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Preferred Service Date:</label>
             <input type="date" name="serviceDate" id="ServiceDate" placeholder="mm/dd/yyyy" required class="w-full h-auto border border-[rgb(0,175,184)] rounded-xl px-3 py-2 pt-3 justify-center text-neutral-400 text-xl font-semibold focus:border-[rgb(0,175,184)] focus:outline-none">
           </div>
           <div id="issueDescription" class="w-full h-auto flex flex-col justify-center items-start mt-4 gap-1">
-            <h3 class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Describe the Issue (if any):</h3>
+            <label for="Description" class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Describe the Issue (if any):</label>
             <textarea name="description" id="Description" placeholder="Describe the issue" required class="w-full h-20 resize-none  border border-[rgb(0,175,184)] rounded-xl px-3 py-2 pt-3 justify-center text-black text-xl font-semibold focus:border-[rgb(0,175,184)] focus:outline-none overflow-hidden"></textarea>
           </div>
           <div id="message" class="w-full h-auto flex flex-col justify-center items-start mt-4 gap-1">
-            <h3 class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Message:</h3>
+            <label for="Message" class="ml-4 justify-center text-black text-xl font-semibold font-mohave leading-7">Message:</label>
             <textarea name="message" id="Message" placeholder="Enter your message" required  class="w-full h-20 resize-none  border border-[rgb(0,175,184)] rounded-xl px-3 py-2 pt-3 justify-center text-black text-xl font-semibold focus:border-[rgb(0,175,184)] focus:outline-none overflow-hidden"></textarea>
           </div>
           <div class="flex justify-center mt-6 self-center">
