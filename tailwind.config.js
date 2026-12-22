@@ -17,6 +17,7 @@ module.exports = {
         md: "1rem"
       },
       spacing: {
+        13: "3.25rem",
         34: "8.5rem",
         54: "13.5rem"
       },
