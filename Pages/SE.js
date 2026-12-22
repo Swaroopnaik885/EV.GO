@@ -36,46 +36,36 @@ window.onload = () => {
 // JS for Image Upload and Preview
 // Image Upload and Preview
 function initializeImageUpload() {
-    const displaySelectedImage = document.getElementById('ImagePreview');
-    const addMore = document.getElementById('addMore');
-    const imageUpload = document.getElementById('ImageUpload');
-    
-    if (displaySelectedImage && addMore && imageUpload) {
-        addMore.addEventListener('click', () => imageUpload.click());
-        displaySelectedImage.addEventListener('click', () => imageUpload.click());
-        imageUpload.addEventListener('change', (event) => {
-            const files = event.target.files;
-            console.log("Selected files:", files);
-
-            // Log each file
-            Array.from(files).forEach((file, index) => {
-                console.log(`Image ${index + 1}:`, {
-                    name: file.name,
-                    type: file.type,
-                    size: file.size + " bytes"
-                });
-            });
-            Array.from(files).forEach((file) => {
-                if (file) {
-                    const reader = new FileReader();
-                    reader.onload = (e) => {
-                        const imgDiv = document.createElement('div');
-                        imgDiv.classList.add('w-20', 'h-20', 'bg-gray-300', 'bg-cover', 'bg-center', 'bg-no-repeat', 'flex-wrap', 'relative', 'z-[20]', 'cursor-pointer', 'flex');
-                        imgDiv.style.backgroundImage = `url(${e.target.result})`;
-                        displaySelectedImage.appendChild(imgDiv);
-                    };
-                    reader.readAsDataURL(file);
-                }
-            });
-            imageUpload.value = '';
-        });
-    } else {
-        console.error('One or more elements are missing:', displaySelectedImage, addMore, imageUpload);
+  const preview = document.getElementById('ImagePreview');
+  const addMore = document.getElementById('addMore');
+  const uploadButton = document.getElementById('Upload');
+  const input = document.getElementById('ImageUpload');
+  if (!preview || !addMore || !input) return;
+  const openPicker = () => input.click();
+  addMore.addEventListener('click', openPicker);
+  uploadButton?.addEventListener('click', openPicker);
+  preview.addEventListener('click', openPicker);
+  input.addEventListener('change', (event) => {
+    const files = Array.from(event.target.files || []);
+    if (files.length > 4) { window.alert('Choose up to 4 images for this demo.'); input.value = ''; return; }
+    if (files.some(file => !file.type.startsWith('image/') || file.size > 5 * 1024 * 1024)) {
+      window.alert('Use image files smaller than 5 MB each. Files stay in this browser and are not uploaded.');
+      input.value = '';
+      return;
     }
+    preview.replaceChildren();
+    files.forEach((file) => {
+      const image = document.createElement('img');
+      image.className = 'h-20 w-20 rounded-lg object-cover';
+      image.alt = 'Selected image preview';
+      image.src = URL.createObjectURL(file);
+      image.addEventListener('load', () => URL.revokeObjectURL(image.src), { once: true });
+      preview.appendChild(image);
+    });
+    input.value = '';
+  });
 }
-
 initializeImageUpload();
-
 
 // JS for Custom Dropdowns
 // Custom Dropdown 1
