@@ -76,7 +76,7 @@ canvas {
 }
 
 #menuSection2 {
-  width: min(82vw, 325px);
+  width: min(66vw, 325px);
   min-width: 0;
   max-width: 325px;
 }
