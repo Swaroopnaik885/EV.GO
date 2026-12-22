@@ -1,40 +1,3 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-app.js";
-import { getDatabase, ref, push, set } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-database.js";
-
-const firebaseConfig = {
-    apiKey: "AIzaSyBE06C511pKHuVzd0NOpOtjFfDzPh9TorI",
-    authDomain: "ev-go--database-e631e.firebaseapp.com",
-    databaseURL: "https://ev-go--database-e631e-default-rtdb.firebaseio.com",
-    projectId: "ev-go--database-e631e",
-    storageBucket: "ev-go--database-e631e.firebasestorage.app",
-    messagingSenderId: "716019420520",
-    appId: "1:716019420520:web:0098f36988a14e20c15add"
-  };
-
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
-const db = getDatabase(app);
-const contactInfoRef = ref(db, "ServiceEnquiryContactInfo");
-
-function saveContactFormData(Fname, Email, Phone, State, City, PinCode, selectedValue, selectedService, SelectedRadio, serviceDate, InquiryType, Message) {
-    let newContactInfoRef = push(contactInfoRef);
-    set(newContactInfoRef, {
-        Fname: Fname,
-        Email: Email,
-        Phone: Phone,
-        State: State,
-        City: City,
-        PinCode: PinCode,
-        SelectedValue: selectedValue,
-        SelectedService: selectedService,
-        SelectedRadio: SelectedRadio,
-        ServiceDate: serviceDate,
-        InquiryType: InquiryType,
-        Message: Message
-    });
-}
-
-
 // JS for Contact Page Tabs
 // Contact Page Tabs
 function initializeContactPageTabs() {
@@ -433,71 +396,34 @@ redirectIDs4.forEach(id => {
 
 // JS for Form Submission
 // Form Submission
-// JS for Form Submission
-// Form Submission
-document.querySelector("#Content_Form").addEventListener("submit", async function (e) {
-  e.preventDefault();
 
-  const form = document.getElementById("Content_Form");
-  const formData = new FormData(form);
+/* This is a portfolio prototype: validate the interaction without transmitting personal data. */
+const demoForm = document.querySelector("#Content_Form");
+if (demoForm) {
+  const status = document.createElement("p");
+  status.className = "w-full rounded-xl border border-teal-500/40 bg-teal-50 px-4 py-3 text-sm text-slate-700";
+  status.setAttribute("role", "status");
+  status.setAttribute("aria-live", "polite");
+  status.textContent = "Portfolio demo only. Form details and uploaded images are not sent or stored.";
+  demoForm.prepend(status);
 
-  try {
-    // 1️⃣ Save to Firebase
-    await saveContactFormData(
-      formData.get("name"),
-      formData.get("email"),
-      formData.get("phone"),
-      formData.get("state"),
-      formData.get("city"),
-      formData.get("pincode"),
-      formData.get("Model1"),
-      formData.get("modelNumber"),
-      formData.get("Model2"),
-      formData.get("contactMethod"),
-      formData.get("serviceDate"),
-      formData.get("description"),
-      formData.get("message")
-    );
+  demoForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!demoForm.reportValidity()) return;
 
-    // 2️⃣ Send email using EmailJS
-    await emailjs.send("service_pcfjic4", "template_y2uki76", {
-      name: formData.get("name"),
-      email: formData.get("email"),
-      phone: formData.get("phone"),
-      state: formData.get("state"),
-      city: formData.get("city"),
-      pincode: formData.get("pincode"),
-      vehicleBrand: formData.get("Model1"),
-      modelNumber: formData.get("modelNumber"),
-      vehicleModel: formData.get("Model2"),
-      contactMethod: formData.get("contactMethod"),
-      serviceDate: formData.get("serviceDate"),
-      description: formData.get("description"),
-      message: formData.get("message"),
-      time: new Date().toLocaleString()
-    });
-
-    // 3️⃣ Keep PHP working locally if available
-    try {
-      const response = await fetch("service_enquiry.php", {
-        method: "POST",
-        body: formData
-      });
-
-      if (response.ok) {
-        const data = await response.text();
-        console.log("PHP Response:", data);
+    const selections = [
+      ["hiddenModelInput1", "dropdownBtn1", "Select an illustrative vehicle model."],
+      ["hiddenModelInput2", "dropdownBtn2", "Select an illustrative service type."]
+    ];
+    for (const [inputId, buttonId, message] of selections) {
+      const input = document.getElementById(inputId);
+      if (!input?.value) {
+        status.textContent = message + " No information has been sent.";
+        document.getElementById(buttonId)?.focus();
+        return;
       }
-    } catch (phpError) {
-      console.warn("service_enquiry.php not available after deployment:", phpError);
     }
 
-    // 4️⃣ Success UI
-    alert("Form submitted successfully!");
-    form.reset();
-
-  } catch (error) {
-    console.error("Error:", error);
-    alert("Something went wrong while submitting the form.");
-  }
-});
+    status.textContent = "Demo interaction complete. No personal information or uploaded files were transmitted or stored.";
+  });
+}
