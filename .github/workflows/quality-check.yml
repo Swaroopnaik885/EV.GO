@@ -22,7 +22,10 @@ jobs:
         run: npm install
       - name: Build production CSS
         run: npm run build
-      - name: Verify generated stylesheet
-        run: test -s assets/css/tailwind.css
+      - name: Verify generated stylesheet and optimized images
+        run: |
+          test -s assets/css/tailwind.css
+          test -s images/motorcycle-helmet.webp
+          test -s images/Nashik-ShowRoom.webp
       - name: Check JavaScript syntax
         run: find . -name '*.js' -not -path './node_modules/*' -print0 | xargs -0 -n1 node --check
