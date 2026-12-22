@@ -36,7 +36,7 @@ window.onload = () => {
 var map = L.map('map').setView([51.505, -0.09], 13);
 
 // Add OpenStreetMap tile layer
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.webp', {
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
 }).addTo(map);
 
@@ -65,7 +65,7 @@ navigator.geolocation.watchPosition(
 
 // Custom icon for showrooms
 var imageIcon1 = L.icon({
-  iconUrl: '../images/Location-Logo.png',
+  iconUrl: '../images/Location-Logo.webp',
   iconSize: [45, 40],
   iconAnchor: [20, 40],
   popupAnchor: [0, -40]
