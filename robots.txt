@@ -1,7 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /Pages/Customer-Support.html
-Disallow: /Pages/General-Enquiry.html
-Disallow: /Pages/S-Enquiry.html
 
 Sitemap: https://swaroopnaik885.github.io/EV.GO/sitemap.xml
