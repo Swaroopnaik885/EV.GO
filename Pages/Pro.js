@@ -296,7 +296,7 @@ redirectIDs4.forEach(id => {
 
 // JS for Price Calculation based on Selected Features
 // Price Calculation
-const checkboxes = document.querySelectorAll("#checkbox");
+const checkboxes = document.querySelectorAll(".checkbox");
 const totalPriceEl = document.getElementById("totalPrice");
 const addToCartBtn = document.getElementById("checkboxBtn");
 let total = 0;
@@ -310,7 +310,7 @@ checkboxes.forEach((checkbox) => {
       total -= price;
     }
     totalPriceEl.textContent = `Total price: ₹${total.toLocaleString("en-IN")}`;
-    const checkedCount = document.querySelectorAll("#checkbox:checked").length;
+    const checkedCount = document.querySelectorAll(".checkbox:checked").length;
     addToCartBtn.textContent = `Added ${checkedCount} item${checkedCount !== 1 ? "s" : ""} to demo selection`;
   });
 });
