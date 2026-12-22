@@ -311,6 +311,6 @@ checkboxes.forEach((checkbox) => {
     }
     totalPriceEl.textContent = `Total price: ₹${total.toLocaleString("en-IN")}`;
     const checkedCount = document.querySelectorAll("#checkbox:checked").length;
-    addToCartBtn.innerHTML = `Added ${checkedCount} item${checkedCount !== 1 ? 's' : ''} to Cart`;
+    addToCartBtn.textContent = `Added ${checkedCount} item${checkedCount !== 1 ? "s" : ""} to demo selection`;
   });
 });
