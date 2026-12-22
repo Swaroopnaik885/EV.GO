@@ -31,64 +31,26 @@ window.onload = () => {
 };
 
 
-// JS for Leaflet Map Integration
-// Initialize map
-var map = L.map('map').setView([51.505, -0.09], 13);
-
-// Add OpenStreetMap tile layer
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.webp', {
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-}).addTo(map);
-
-// User location marker
-var userMarker = L.marker([51.505, -0.09]).addTo(map)
-  .bindPopup('You are here').openPopup();
-
-// Track user location
-navigator.geolocation.watchPosition(
-  function(position) {
-    var lat = position.coords.latitude;
-    var lon = position.coords.longitude;
-
-    userMarker.setLatLng([lat, lon]);
-    map.setView([lat, lon], 14);
-  },
-  function(error) {
-    alert('Error getting location: ' + error.message);
-  },
-  {
-    enableHighAccuracy: true,
-    maximumAge: 10000,
-    timeout: 10000
-  }
-);
-
-// Custom icon for showrooms
-var imageIcon1 = L.icon({
-  iconUrl: '../images/Location-Logo.webp',
-  iconSize: [45, 40],
-  iconAnchor: [20, 40],
-  popupAnchor: [0, -40]
-});
-
-// Showroom markers
-L.marker([19.236540172746263, 73.13053372769332], { icon: imageIcon1 })
-  .addTo(map)
-  .bindPopup('Kalyan Showroom');
-L.marker([19.2972289241795, 73.06333664676654], { icon: imageIcon1 })
-  .addTo(map)
-  .bindPopup('Bhiwandi Showroom');
-L.marker([19.22387779093676, 73.09949366717157], { icon: imageIcon1 })
-  .addTo(map)
-  .bindPopup('Dombivli Showroom');
-L.marker([19.247869023561798, 73.10635758352211], { icon: imageIcon1 })
-  .addTo(map)
-  .bindPopup('Kongaon Showroom');
-
-// Remove Leaflet attribution prefix (optional)
-L.control.attribution({ prefix: false }).addTo(map);
-
-
+// Leaflet map: static illustrative markers only; no visitor location is requested.
+const mapElement = document.getElementById("map");
+if (mapElement && window.L) {
+  const demoMap = L.map(mapElement, { scrollWheelZoom: false }).setView([19.24, 73.13], 11);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(demoMap);
+  const demoIcon = L.icon({ iconUrl: "../images/Location-Logo.webp", iconSize: [40, 36], iconAnchor: [20, 36], popupAnchor: [0, -34] });
+  [
+    { coords: [19.23654, 73.13053], label: "Sample marker · Kalyan" },
+    { coords: [19.29723, 73.06334], label: "Sample marker · Bhiwandi" },
+    { coords: [19.22388, 73.09949], label: "Sample marker · Dombivli" },
+    { coords: [19.24787, 73.10636], label: "Sample marker · Kongaon" }
+  ].forEach(({ coords, label }) => {
+    L.marker(coords, { icon: demoIcon }).addTo(demoMap).bindPopup('<strong>' + label + '</strong><br>Illustrative portfolio data — not a real EV.GO location.');
+  });
+  L.control.scale({ imperial: false }).addTo(demoMap);
+  L.control.attribution({ prefix: false }).addTo(demoMap);
+}
 // JS for Navigation Bar Redirection
 // Navigation Bar Redirection
 let HOME_Page1 = document.getElementById('HOME1');
