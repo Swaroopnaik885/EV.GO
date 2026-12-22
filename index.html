@@ -36,17 +36,17 @@
             }
             /* Chrome, Edge, Safari */
             ::-webkit-scrollbar {
-              width: 0px;
-              height: 0px;
+                width: 0px;
+                height: 0px;
             }
             /* Firefox */
             html {
-              scrollbar-width: none;
-              scroll-behavior: smooth;
+                scrollbar-width: none;
+                scroll-behavior: smooth;
             }
             /* IE / old Edge */
             body {
-              -ms-overflow-style: none;
+                -ms-overflow-style: none;
             }
             @font-face {
                 font-family: 'CustomFont';
@@ -66,17 +66,17 @@
                     border-radius 1s ease-in-out;
                 }
             @keyframes slideIn {
-              from {
-                transform: translateX(5vw);
-                opacity: 0;
-              }
-              to {
-                transform: translateX(0);
-                opacity: 1;
-              }
+                from {
+                    transform: translateX(5vw);
+                    opacity: 0;
+                }
+                to {
+                    transform: translateX(0);
+                    opacity: 1;
+                }
             }
             .animate-slide-in {
-              animation: slideIn 1.5s ease-out forwards;
+                animation: slideIn 1.5s ease-out forwards;
             }
             .hide{
                 position: absolute; 
@@ -85,10 +85,10 @@
                 visibility: hidden;
             }
             #products-wrapper::-webkit-scrollbar {
-              display: none;
+                display: none;
             }
             #products-wrapper {
-              scrollbar-width: none;
+                scrollbar-width: none;
             }
             #container > div {
             transition: flex-grow 0.5s ease-in-out;
@@ -110,25 +110,25 @@
                 backdrop-filter: blur(20px);
             }
             #products-wrapper {
-  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: transform;
-}
-#products-wrapper:active {
-  cursor: grabbing;
-}
+                transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+                will-change: transform;
+            }
+            #products-wrapper:active {
+                cursor: grabbing;
+            }
         </style>
         
     </head>
     <body id="body" class="w-full h-auto m-0 p-0 scroll-smooth select-none overflow-x-hidden relative pt-16 lg:pt-0">
 
         <nav id="M-bar" class="mx-auto z-50 bg-white w-full h-auto flex lg:hidden items-end justify-between py-3 pt-5 px-6 shadow-[0px_4px_4px_0px_rgba(0,0,0,0.20)] fixed top-0 left-0 right-0">
-          <a id="Logo1" href="index.html" class=" w-auto h-auto flex justify-center items-end gap-2">
-            <img href="index.html" class="w-14" src="images/LOGO.png" alt="Logo" decoding="async" loading="eager">
-            <div class="text-black text-3xl font-['Alumni_Sans_Inline_One'] font-normal self-end h-7 flex lg:hidden">
-              EV.GO!
-            </div> 
-          </a>
-          <svg id="menuBar4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="cursor-pointer w-6"><g fill="none"><path d="m12.593 23.258l-.011.002l-.071.035l-.02.004l-.014-.004l-.071-.035q-.016-.005-.024.005l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.017-.018m.265-.113l-.013.002l-.185.093l-.01.01l-.003.011l.018.43l.005.012l.008.007l.201.093q.019.005.029-.008l.004-.014l-.034-.614q-.005-.018-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.004-.011l.017-.43l-.003-.012l-.01-.01z"/><path class="fill-teal-600 hover:fill-teal-700" d="M20 17.5a1.5 1.5 0 0 1 .144 2.993L20 20.5H4a1.5 1.5 0 0 1-.144-2.993L4 17.5zm0-7a1.5 1.5 0 0 1 0 3H4a1.5 1.5 0 0 1 0-3zm0-7a1.5 1.5 0 0 1 0 3H4a1.5 1.5 0 1 1 0-3z"/></g></svg>
+            <a id="Logo1" href="index.html" class=" w-auto h-auto flex justify-center items-end gap-2">
+                <img href="index.html" class="w-14" src="images/LOGO.png" alt="Logo" decoding="async" loading="eager">
+                <div class="text-black text-3xl font-['Alumni_Sans_Inline_One'] font-normal self-end h-7 flex lg:hidden">
+                    EV.GO!
+                </div> 
+            </a>
+            <svg id="menuBar4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="cursor-pointer w-6"><g fill="none"><path d="m12.593 23.258l-.011.002l-.071.035l-.02.004l-.014-.004l-.071-.035q-.016-.005-.024.005l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.017-.018m.265-.113l-.013.002l-.185.093l-.01.01l-.003.011l.018.43l.005.012l.008.007l.201.093q.019.005.029-.008l.004-.014l-.034-.614q-.005-.018-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.004-.011l.017-.43l-.003-.012l-.01-.01z"/><path class="fill-teal-600 hover:fill-teal-700" d="M20 17.5a1.5 1.5 0 0 1 .144 2.993L20 20.5H4a1.5 1.5 0 0 1-.144-2.993L4 17.5zm0-7a1.5 1.5 0 0 1 0 3H4a1.5 1.5 0 0 1 0-3zm0-7a1.5 1.5 0 0 1 0 3H4a1.5 1.5 0 1 1 0-3z"/></g></svg>
         </nav>
 
         <div id="menuSection1" class="w-full h-auto absolute z-50 bg-white border-b border-slate-400 hidden lg:flex justify-center items-start gap-10 px-5 lg:px-10 rounded-bl-2xl rounded-br-2xl py-5 lg:py-10">
@@ -220,11 +220,11 @@
             <nav class="relative z-10 bg-white lg:bg-transparent w-full hidden lg:flex items-center justify-between lg:py-6 lg:px-0 shadow-[0px_4px_4px_0px_rgba(0,0,0,0.20)] lg:shadow-none">
                 <a href="index.html"><img id="Logo2" class="w-14 sm:w-28 lg:w-20 " src="images/LOGO.png" alt="Logo" decoding="async" loading="lazy"></a>
                 <ul class="ml-auto flex items-center justify-center gap-6 lg:gap-24 text-black text-lg sm:text-xl lg:text-xl font-normal font-['Mohave'] cursor-pointer">
-                  <li id="HOME2"     class="text-black font-semibold font-mohave cursor-pointer">HOME</li>
-                  <li id="PRODUCT2"  class="cursor-pointer">PRODUCT</li>
-                  <li id="GALLERY2"  class="cursor-pointer">GALLERY</li>
-                  <li id="CONTACT2"  class="cursor-pointer">CONTACT</li>
-                  <svg id="menuBar1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="cursor-pointer w-5 lg:w-6 "><g fill="none"><path d="m12.593 23.258l-.011.002l-.071.035l-.02.004l-.014-.004l-.071-.035q-.016-.005-.024.005l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.017-.018m.265-.113l-.013.002l-.185.093l-.01.01l-.003.011l.018.43l.005.012l.008.007l.201.093q.019.005.029-.008l.004-.014l-.034-.614q-.005-.018-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.004-.011l.017-.43l-.003-.012l-.01-.01z"/><path class="fill-teal-600 hover:fill-teal-700" d="M20 17.5a1.5 1.5 0 0 1 .144 2.993L20 20.5H4a1.5 1.5 0 0 1-.144-2.993L4 17.5zm0-7a1.5 1.5 0 0 1 0 3H4a1.5 1.5 0 0 1 0-3zm0-7a1.5 1.5 0 0 1 0 3H4a1.5 1.5 0 1 1 0-3z"/></g></svg>
+                    <li id="HOME2"     class="text-black font-semibold font-mohave cursor-pointer">HOME</li>
+                    <li id="PRODUCT2"  class="cursor-pointer">PRODUCT</li>
+                    <li id="GALLERY2"  class="cursor-pointer">GALLERY</li>
+                    <li id="CONTACT2"  class="cursor-pointer">CONTACT</li>
+                    <svg id="menuBar1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="cursor-pointer w-5 lg:w-6 "><g fill="none"><path d="m12.593 23.258l-.011.002l-.071.035l-.02.004l-.014-.004l-.071-.035q-.016-.005-.024.005l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.017-.018m.265-.113l-.013.002l-.185.093l-.01.01l-.003.011l.018.43l.005.012l.008.007l.201.093q.019.005.029-.008l.004-.014l-.034-.614q-.005-.018-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.004-.011l.017-.43l-.003-.012l-.01-.01z"/><path class="fill-teal-600 hover:fill-teal-700" d="M20 17.5a1.5 1.5 0 0 1 .144 2.993L20 20.5H4a1.5 1.5 0 0 1-.144-2.993L4 17.5zm0-7a1.5 1.5 0 0 1 0 3H4a1.5 1.5 0 0 1 0-3zm0-7a1.5 1.5 0 0 1 0 3H4a1.5 1.5 0 1 1 0-3z"/></g></svg>
                 </ul>
             </nav>
             <div id="moveBG" class="max-w-[1536px] mx-auto absolute inset-y-0 left-[clamp(0rem,20vw,0rem)] lg:w-[55vw] h-[50rem] z-70 overflow-hidden hidden lg:flex">
@@ -1419,11 +1419,11 @@
                 <div id="Extra" class="w-full lg:w-52 flex flex-col justify-center items-center lg:items-start gap-3 col-span-2">
                     <div id="WebName" class="w-full h-auto flex justify-center items-center lg:hidden text-white text-3xl font-normal font-['Alumni_Sans_Inline_One'] text-center">EV.GO!</div>
                     <div id="iconsList" class="flex justify-between items-center gap-5 lg:gap-3">
-                      <img src="SVG/Instagram.svg" class="w-6" alt="Instagram"  decoding="async" loading="lazy">
-                      <img src="SVG/YoutubeSVG.svg" class="w-6" alt="YoutubeSVG"  decoding="async" loading="lazy">
-                      <img src="SVG/TwitterSVG.svg" class="w-6" alt="TwitterSVG"  decoding="async" loading="lazy">
-                      <img src="SVG/FaceBook.svg" class="w-4" alt="Facebook"  decoding="async" loading="lazy">
-                      <img src="SVG/LinkedIn.svg" class="w-6" alt="LinkedIn"  decoding="async" loading="lazy">
+                        <img src="SVG/Instagram.svg" class="w-6" alt="Instagram"  decoding="async" loading="lazy">
+                        <img src="SVG/YoutubeSVG.svg" class="w-6" alt="YoutubeSVG"  decoding="async" loading="lazy">
+                        <img src="SVG/TwitterSVG.svg" class="w-6" alt="TwitterSVG"  decoding="async" loading="lazy">
+                        <img src="SVG/FaceBook.svg" class="w-4" alt="Facebook"  decoding="async" loading="lazy">
+                        <img src="SVG/LinkedIn.svg" class="w-6" alt="LinkedIn"  decoding="async" loading="lazy">
                     </div>
                     <div id="Context" class="w-52 text-white text-md lg:text-sm font-medium font-['Mohave'] text-center lg:text-start">The EV.GO rental scooter app is coming soon to Play Store and the App Store.</div>
                     <div id="imgList" class="flex justify-start items-center gap-4">
@@ -1443,7 +1443,7 @@
         <div id="menuOverlay" class="fixed inset-0 bg-black/50 opacity-0 pointer-events-none transition-opacity duration-500 z-40 hidden lg:block"></div>
 
         <div id="menuOverlay2"
-             class="fixed inset-0 bg-black/40 opacity-0 pointer-events-none transition-opacity duration-300 z-40 block lg:hidden">
+            class="fixed inset-0 bg-black/40 opacity-0 pointer-events-none transition-opacity duration-300 z-40 block lg:hidden">
         </div>
 
         <script src="https://cdn.tailwindcss.com"></script>
