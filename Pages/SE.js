@@ -58,8 +58,8 @@ function initializeImageUpload() {
       const image = document.createElement('img');
       image.className = 'h-20 w-20 rounded-lg object-cover';
       image.alt = 'Selected image preview';
-      image.src = URL.createObjectURL(file);
-      image.addEventListener('load', () => URL.revokeObjectURL(image.src), { once: true });
+      image.src = URL.createObjecturl(file);
+      image.addEventListener('load', () => URL.revokeObjecturl(image.src), { once: true });
       preview.appendChild(image);
     });
     input.value = '';
