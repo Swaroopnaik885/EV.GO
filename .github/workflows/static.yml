@@ -31,10 +31,16 @@ jobs:
         run: npm install
       - name: Build production CSS
         run: npm run build
+      - name: Prepare static Pages output
+        run: |
+          mkdir -p _site
+          cp index.html script.js robots.txt sitemap.xml _site/
+          cp -R Pages Ai SVG images fonts assets _site/
+          touch _site/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: './_site'
 
   deploy:
     needs: build
