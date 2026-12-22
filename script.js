@@ -956,9 +956,9 @@ ComScrollRight.addEventListener('pointerdown', () => {
     CRange.textContent = "85 km";
     Modes.textContent = "Eco, Normal, Sports";
     Palette.innerHTML = `
-      <div id="color" class="w-4 h-4 rounded-full bg-[rgb(255,255,255)] border border-black"></div>
-      <div id="color" class="w-4 h-4 rounded-full bg-[rgb(0,0,0)] border border-black"></div>
-      <div id="color" class="w-4 h-4 rounded-full bg-[rgb(103,119,124)] border border-black"></div>
+      <div class="color class="w-4 h-4 rounded-full bg-[rgb(255,255,255)] border border-black"></div>
+      <div class="color class="w-4 h-4 rounded-full bg-[rgb(0,0,0)] border border-black"></div>
+      <div class="color class="w-4 h-4 rounded-full bg-[rgb(103,119,124)] border border-black"></div>
     `;
     CTime.textContent = "8.5 Hrs";
     SBWPeriod.textContent = "4yrs/40,000 kms";
@@ -979,8 +979,8 @@ ComScrollRight.addEventListener('pointerdown', () => {
     CRange.textContent = "100 km";
     Modes.textContent = "Eco, Normal Hyper";
     Palette.innerHTML = `
-      <div id="color" class="w-4 h-4 rounded-full bg-[rgb(255,255,255)] border border-black"></div>
-      <div id="color" class="w-4 h-4 rounded-full bg-[rgb(0,0,0)] border border-black"></div>
+      <div class="color class="w-4 h-4 rounded-full bg-[rgb(255,255,255)] border border-black"></div>
+      <div class="color class="w-4 h-4 rounded-full bg-[rgb(0,0,0)] border border-black"></div>
     `;
     CTime.textContent = "10 Hrs";
     SBWPeriod.textContent = "4yrs/60,000 kms";
@@ -1004,9 +1004,9 @@ ComScrollLeft.addEventListener('pointerdown', () => {
     CRange.textContent = "85 km";
     Modes.textContent = "Eco, Normal, Sports";
     Palette.innerHTML = `
-      <div id="color" class="w-4 h-4 rounded-full bg-[rgb(255,255,255)] border border-black"></div>
-      <div id="color" class="w-4 h-4 rounded-full bg-[rgb(0,0,0)] border border-black"></div>
-      <div id="color" class="w-4 h-4 rounded-full bg-[rgb(103,119,124)] border border-black"></div>
+      <div class="color class="w-4 h-4 rounded-full bg-[rgb(255,255,255)] border border-black"></div>
+      <div class="color class="w-4 h-4 rounded-full bg-[rgb(0,0,0)] border border-black"></div>
+      <div class="color class="w-4 h-4 rounded-full bg-[rgb(103,119,124)] border border-black"></div>
     `;
     CTime.textContent = "8.5 Hrs";
     SBWPeriod.textContent = "4yrs/40,000 kms";
@@ -1027,9 +1027,9 @@ ComScrollLeft.addEventListener('pointerdown', () => {
     CRange.textContent = "60 km";
     Modes.textContent = "Eco, Normal";
     Palette.innerHTML = `
-      <div id="color" class="w-4 h-4 rounded-full bg-[rgb(255,255,255)] border border-black"></div>
-      <div id="color" class="w-4 h-4 rounded-full bg-[rgb(0,0,0)] border border-black"></div>
-      <div id="color" class="w-4 h-4 rounded-full bg-[rgb(103,119,124)] border border-black"></div>
+      <div class="color class="w-4 h-4 rounded-full bg-[rgb(255,255,255)] border border-black"></div>
+      <div class="color class="w-4 h-4 rounded-full bg-[rgb(0,0,0)] border border-black"></div>
+      <div class="color class="w-4 h-4 rounded-full bg-[rgb(103,119,124)] border border-black"></div>
     `;
     CTime.textContent = "6 Hrs";
     SBWPeriod.textContent = "3yrs/30,000 kms";
