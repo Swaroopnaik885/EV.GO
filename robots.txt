@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://swaroopnaik885.github.io/EV.GO/sitemap.xml

@@ -97,7 +97,7 @@ const PRO5 = document.getElementById('Pro5');
 PRO1.classList.add( 'border-2', 'border-teal-500');
 
 PRO1.addEventListener('mouseenter', function() {
-    MainIMG.src = "../images/EBikewBG4.webp";
+    MainIMG.src = "../images/EBikewBG4.png";
     PRO1.classList.add( 'border-2', 'border-teal-500');
     PRO2.classList.remove( 'border-2', 'border-teal-500');
     PRO3.classList.remove( 'border-2', 'border-teal-500');
@@ -105,7 +105,7 @@ PRO1.addEventListener('mouseenter', function() {
     PRO5.classList.remove( 'border-2', 'border-teal-500');
 });
 PRO2.addEventListener('mouseenter', function() {
-    MainIMG.src = "../images/EBikew-With-BG1.webp";
+    MainIMG.src = "../images/EBikew-With-BG1.png";
     PRO1.classList.remove( 'border-2', 'border-teal-500');
     PRO2.classList.add( 'border-2', 'border-teal-500');
     PRO3.classList.remove( 'border-2', 'border-teal-500');
@@ -113,7 +113,7 @@ PRO2.addEventListener('mouseenter', function() {
     PRO5.classList.remove( 'border-2', 'border-teal-500');
 });
 PRO3.addEventListener('mouseenter', function() {
-    MainIMG.src = "../images/EBikew-With-BG2.webp";
+    MainIMG.src = "../images/EBikew-With-BG2.png";
     PRO1.classList.remove( 'border-2', 'border-teal-500');
     PRO2.classList.remove( 'border-2', 'border-teal-500');
     PRO3.classList.add( 'border-2', 'border-teal-500');
@@ -121,7 +121,7 @@ PRO3.addEventListener('mouseenter', function() {
     PRO5.classList.remove( 'border-2', 'border-teal-500');
 });
 PRO4.addEventListener('mouseenter', function() {
-    MainIMG.src = "../images/EBikew-With-BG3.webp";
+    MainIMG.src = "../images/EBikew-With-BG3.png";
     PRO1.classList.remove( 'border-2', 'border-teal-500');
     PRO2.classList.remove( 'border-2', 'border-teal-500');
     PRO3.classList.remove( 'border-2', 'border-teal-500');
@@ -129,7 +129,7 @@ PRO4.addEventListener('mouseenter', function() {
     PRO5.classList.remove( 'border-2', 'border-teal-500');
 });
 PRO5.addEventListener('mouseenter', function() {
-    MainIMG.src = "../images/EBikew-With-BG4.webp";
+    MainIMG.src = "../images/EBikew-With-BG4.png";
     PRO1.classList.remove( 'border-2', 'border-teal-500');
     PRO2.classList.remove( 'border-2', 'border-teal-500');
     PRO3.classList.remove( 'border-2', 'border-teal-500');

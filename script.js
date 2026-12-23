@@ -149,7 +149,7 @@ function responsiveValue({ screen, max1, min1, max2, min2, max3, min3, max4, min
 
 const bikeConfigs = {
   1: {
-    img: "images/EBikewBG1.webp",
+    img: "images/EBikewBG1.png",
     name: "EVO10S",
     stats: ["117 kmph", "176 km", "4", "4.5"],
 
@@ -159,7 +159,7 @@ const bikeConfigs = {
   },
 
   2: {
-    img: "images/EBikewBG2.webp",
+    img: "images/EBikewBG2.png",
     name: "EVO20A",
     stats: ["180 kmph", "200 km", "7.3", "7"],
 
@@ -169,7 +169,7 @@ const bikeConfigs = {
   },
 
   3: {
-    img: "images/EBikewBG4.webp",
+    img: "images/EBikewBG4.png",
     name: "EVO50X",
     stats: ["112 kmph", "186 km", "5.3", "7"],
 
@@ -799,8 +799,8 @@ const Varient1 = document.getElementById('Varient1');
 const Varient2 = document.getElementById('Varient2');
 
 colorPallet1.addEventListener('pointerdown', function() {
-    Varient1.src = "images/EBikewBG2.2.webp";
-    Varient2.src = "images/EBikewBG2.2.webp";
+    Varient1.src = "images/EBikewBG2.2.png";
+    Varient2.src = "images/EBikewBG2.2.png";
     colorPallet1.classList.add('w-6', 'h-6', 'lg:w-12', 'lg:h-12', '2xl:w-16', '2xl:h-16');
     colorPallet2.classList.add('w-5', 'h-5', 'lg:w-10', 'lg:h-10', '2xl:w-14', '2xl:h-14');
     colorPallet3.classList.add('w-5', 'h-5', 'lg:w-10', 'lg:h-10', '2xl:w-14', '2xl:h-14');
@@ -808,8 +808,8 @@ colorPallet1.addEventListener('pointerdown', function() {
     colorPallet3.classList.remove('w-6', 'h-6', 'lg:w-12', 'lg:h-12', '2xl:w-16', '2xl:h-16');
 });
 colorPallet2.addEventListener('pointerdown', function() {
-    Varient1.src = "images/EBikewBG2.0.webp";
-    Varient2.src = "images/EBikewBG2.0.webp";
+    Varient1.src = "images/EBikewBG2.0.png";
+    Varient2.src = "images/EBikewBG2.0.png";
     colorPallet1.classList.add('w-5', 'h-5', 'lg:w-10', 'lg:h-10', '2xl:w-14', '2xl:h-14');
     colorPallet2.classList.add('w-6', 'h-6', 'lg:w-12', 'lg:h-12', '2xl:w-16', '2xl:h-16');
     colorPallet3.classList.add('w-5', 'h-5', 'lg:w-10', 'lg:h-10', '2xl:w-14', '2xl:h-14');
@@ -817,8 +817,8 @@ colorPallet2.addEventListener('pointerdown', function() {
     colorPallet3.classList.remove('w-6', 'h-6', 'lg:w-12', 'lg:h-12', '2xl:w-16', '2xl:h-16');
 });
 colorPallet3.addEventListener('pointerdown', function() {
-    Varient1.src = "images/EBikewBG2.1.webp";
-    Varient2.src = "images/EBikewBG2.1.webp";
+    Varient1.src = "images/EBikewBG2.1.png";
+    Varient2.src = "images/EBikewBG2.1.png";
     colorPallet1.classList.add('w-5', 'h-5', 'lg:w-10', 'lg:h-10', '2xl:w-14', '2xl:h-14');
     colorPallet2.classList.add('w-5', 'h-5', 'lg:w-10', 'lg:h-10', '2xl:w-14', '2xl:h-14');
     colorPallet3.classList.add('w-6', 'h-6', 'lg:w-12', 'lg:h-12', '2xl:w-16', '2xl:h-16');
@@ -948,7 +948,7 @@ let compareIndex = 0;
 
 ComScrollRight.addEventListener('pointerdown', () => {
   if (compareIndex === 0) {
-    CompareImg.src = "images/EBikewBG2.webp";
+    CompareImg.src = "images/EBikewBG2.png";
     ProName.textContent = "EVO 20A";
     OGPrice.textContent = "₹1,21999";
     EMIPrice.textContent = "EMI starts at ₹4,299";
@@ -971,7 +971,7 @@ ComScrollRight.addEventListener('pointerdown', () => {
     compareIndex = 1;
   }
   else if (compareIndex === 1) {
-    CompareImg.src = "images/EBikewBG4.webp";
+    CompareImg.src = "images/EBikewBG4.png";
     ProName.textContent = "EVO 50X";
     OGPrice.textContent = "₹1,35,999";
     EMIPrice.textContent = "EMI starts at ₹3,500";
@@ -996,7 +996,7 @@ ComScrollRight.addEventListener('pointerdown', () => {
 
 ComScrollLeft.addEventListener('pointerdown', () => {
   if (compareIndex === 2) {
-    CompareImg.src = "images/EBikewBG2.webp";
+    CompareImg.src = "images/EBikewBG2.png";
     ProName.textContent = "EVO 20A";
     OGPrice.textContent = "₹1,21999";
     EMIPrice.textContent = "EMI starts at ₹4,299";
@@ -1019,7 +1019,7 @@ ComScrollLeft.addEventListener('pointerdown', () => {
     compareIndex = 1;
   } 
   else if (compareIndex === 1) {
-    CompareImg.src = "images/EBikewBG1.webp";
+    CompareImg.src = "images/EBikewBG1.png";
     ProName.textContent = "EVO 10S";
     OGPrice.textContent = "₹1,04,999";
     EMIPrice.textContent = "EMI starts at ₹3,699";
