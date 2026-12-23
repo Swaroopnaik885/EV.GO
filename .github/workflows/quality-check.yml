@@ -1,0 +1,31 @@
+name: Quality checks
+
+on:
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static-quality:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dependencies
+        run: npm install
+      - name: Build production CSS
+        run: npm run build
+      - name: Verify generated stylesheet and optimized images
+        run: |
+          test -s assets/css/tailwind.css
+          test -s images/motorcycle-helmet.webp
+          test -s images/Nashik-ShowRoom.webp
+      - name: Check JavaScript syntax
+        run: find . -name '*.js' -not -path './node_modules/*' -print0 | xargs -0 -n1 node --check
